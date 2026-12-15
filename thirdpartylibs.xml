@@ -1,0 +1,23 @@
+<?xml version="1.0"?>
+<libraries>
+  <library>
+    <location>amd/src/local/wordfilter.js</location>
+    <name>TinyMCE 5 paste plugin WordFilter (ES6 port)</name>
+    <description>Port of modules/tinymce/src/plugins/paste/main/ts/core/WordFilter.ts from the TinyMCE 5.10.9 open-source release.</description>
+    <license>LGPL</license>
+    <version>5.10.9</version>
+    <licenseversion>2.1</licenseversion>
+    <repository>https://github.com/tinymce/tinymce/tree/5.10.9</repository>
+    <customised>Settings are passed as parameters; img elements are kept unless their src is a file:// URL; numeric font weights of 600 and above map to bold and other weights are dropped; bold and italic wrap in strong and em; s is emitted instead of strike; underline, line-through, subscript and superscript styles on a span wrap in u, s, sub and sup; only a paragraph that carries an mso-list style becomes a list item; ol keeps its start attribute; data-* and aria-* attributes are removed; LibreOffice Writer content is detected on its nested font tags.</customised>
+  </library>
+  <library>
+    <location>amd/src/local/utils.js</location>
+    <name>TinyMCE 5 paste plugin Utils filter helper (ES6 port)</name>
+    <description>Port of the filter function from modules/tinymce/src/plugins/paste/main/ts/core/Utils.ts from the TinyMCE 5.10.9 open-source release.</description>
+    <license>LGPL</license>
+    <version>5.10.9</version>
+    <licenseversion>2.1</licenseversion>
+    <repository>https://github.com/tinymce/tinymce/tree/5.10.9</repository>
+    <customised>Only the filter function and the nbsp constant are ported.</customised>
+  </library>
+</libraries>
